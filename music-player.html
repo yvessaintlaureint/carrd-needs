@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <!-- GlenThemes Music Player Scripts -->
+    <script src="//glen-players.gitlab.io/03/core.js"></script>
+    <link href="//glen-players.gitlab.io/03/main.css" rel="stylesheet">
+
+    <style element="glenplayer03">
+        [glenplayer03]{
+            --MusicPlayer-Screen-Gap:30px;
+            --MusicPlayer-Width:280px;
+            z-index:699;
+
+            --MusicPlayer-Always-Show:"no";
+            --MusicPlayer-Start-State:"hide";
+            --MusicPlayer-Interaction-Trigger:"hover";
+            --MusicPlayer-Animation-Speed:0.7s;
+
+            --Autoplay-First-Song:"no";
+            --Autoplay-Next-Song:"yes";
+            --Loop-Playlist:"yes";
+
+            --MusicPlayer-Title-Size:0.7rem;
+            --MusicPlayer-Title-Color:#e0e0d7;
+            --MusicPlayer-Title-BG:#202127;
+            --MusicPlayer-Title-Padding:14px;
+            --MusicPlayer-Title-Rounded-Corners:8px;
+
+            --MusicPlayer-List-Padding:14px;
+            --MusicPlayer-List-BG:#ffffff;
+            --MusicPlayer-List-Borders-Size:1px;
+            --MusicPlayer-List-Borders-Color:#eeeeee;
+            --MusicPlayer-List-Row-Spacing:9px;
+
+            --MusicPlayer-Album-Image-Size:32px;
+            --MusicPlayer-Album-Image-Rounded-Corners:3px;
+            --MusicPlayer-Album-Gap-Right:10px;
+
+            --MusicPlayer-Song-Name-Size:0.65rem;
+            --MusicPlayer-Song-Name-Color:#6f7480;
+
+            --MusicPlayer-Artist-Name-Size:0.7rem;
+            --MusicPlayer-Artist-Name-Color:#4f576a;
+
+            --MusicPlayer-Details-Row-Gap:2px;
+            --MusicPlayer-Scrollbar-Color:#e4e4e7;
+
+            --MusicPlayer-Icon-Style:"fill";
+            --MusicPlayer-Buttons-Touch-Padding:4px;
+            --MusicPlayer-Buttons-Size:12px;
+            --MusicPlayer-Buttons-Color:#000000;
+        }
+
+        @media (max-width: 600px) {
+            [glenplayer03] {
+                --MusicPlayer-Width: 210px;
+                --MusicPlayer-Screen-Gap: 16px;
+
+                --MusicPlayer-Title-Size: 0.62rem;
+                --MusicPlayer-Title-Padding: 10px;
+
+                --MusicPlayer-List-Padding: 10px;
+                --MusicPlayer-Album-Image-Size: 26px;
+
+                --MusicPlayer-Song-Name-Size: 0.58rem;
+                --MusicPlayer-Artist-Name-Size: 0.62rem;
+
+                --MusicPlayer-Buttons-Size: 10px;
+                --MusicPlayer-Buttons-Touch-Padding: 3px;
+            }
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background: transparent;
+        }
+    </style>
+</head>
+
+<body>
+
+<section glenplayer03 position="left">
+    <button player-title>
+        <h3>Malik's Playlist</h3>
+    </button>
+
+    <div music-list>
+
+        <!-- SONG 1 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b273c23a0f279ddfa8be694877b7">
+            <figcaption song-details>
+                <span song-name>His Cars Isn't Yours</span>
+                <span artist-name>WENDY</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/1tfb960pbex8cjj1vevbg/His-Car-Isn-t-Yours-WENDY.m4a?rlkey=fcso2cpw020ce791apn4gagn9&st=vr5ur1a6&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 2 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b273a9b8b147bc01b4c3d0bfd994">
+            <figcaption song-details>
+                <span song-name>WANTCHU</span>
+                <span artist-name>Keshi</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/ky5gr6x06zr4awljiwhx2/Wantchu-keshi.m4a?rlkey=ovq28hsgclrrm2jnbzk6a3srt&st=tczluuam&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 3 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b273833cadbe68a62e9498f91525">
+            <figcaption song-details>
+                <span song-name>WA-R-R</span>
+                <span artist-name>Colde</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/jsx96thmr9l2m9rzhcu6b/WA-R-R.mp3?rlkey=4jbaiohlp0hulvkcga4o33p7a&st=7s9yqf75&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 4 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b273215627f2b08cc34c4efd5980">
+            <figcaption song-details>
+                <span song-name>Million Places</span>
+                <span artist-name>XG</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/va58qwus8ytsxaeb8o3pv/MILLION-PLACES.mp3?rlkey=jq6fanzmczrqpdacfds073u84&st=mktpcs63&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 5 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b27388fb60fcc6463418718a4bcf">
+            <figcaption song-details>
+                <span song-name>By My Side Ft. Tiara Andini</span>
+                <span artist-name>Zack Tabudlo, Tiara Andini</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/dpukjt65a7bwfkcdvfdkt/By-My-Side-ft.-Tiara-Andini.mp3?rlkey=3ax3vyup0rm1242ful6juvodb&st=x49f5ior&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 6 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b2730ab54ce9be8cc71deb33343f">
+            <figcaption song-details>
+                <span song-name>Skrr Ft. GISELLE</span>
+                <span artist-name>HAON, GISELLE</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/fzkb1f66gn0sgf6cnpvuc/2-Skrr-feat-GISELLE-HAON-GISELLE.m4a?rlkey=xlo8wrkpqy7m1ok5uglcdvxbh&st=po187chu&dl=1" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 7 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b27319f16592da6f918a04ef6b7c">
+            <figcaption song-details>
+                <span song-name>Sining Ft. Jay R</span>
+                <span artist-name>Dionela, Jay R</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/gxm2tu4cqlvzmdn0beob7/Sining-feat.-Jay-R.mp3?rlkey=mvpjllnjmqb7y01ihvioy7u6k&st=5un15f7h&dl=0" volume="70%"></audio>
+        </figure>
+
+        <!-- SONG 8 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b2737bf1e8d5308b5286c7b2fe5c">
+            <figcaption song-details>
+                <span song-name>Say</span>
+                <span artist-name>Keshi</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/tq39fiw54rr7wganv5i8o/Say.mp3?rlkey=qxz5hwy2c37xa2p8mvahg0mw8&st=91syedpc&dl=1" volume="70%"></audio>
+        </figure>
+
+      <!-- SONG 9 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b27318e6373800b5d51e4a4d91bc">
+            <figcaption song-details>
+                <span song-name>Understand</span>
+                <span artist-name>MELOH, Gist</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/3uhz28ew3sk6z9avwoq8l/Understand.mp3?rlkey=6n9x8d9zgmzlnyly40whhqi6r&st=kuueziuz&dl=0" volume="70%"></audio>
+        </figure>
+
+      <!-- SONG 10 -->
+        <figure song-row>
+            <img album-image src="https://i.scdn.co/image/ab67616d0000b273aed0f31dcd91c3c0a4a6ca73">
+            <figcaption song-details>
+                <span song-name>Scott & Zelda</span>
+                <span artist-name>BIBI</span>
+            </figcaption>
+            <audio src="https://www.dropbox.com/scl/fi/bjrzsxcww44d3oi8tw4uy/Scott-and-Zelda.mp3?rlkey=hlaya9889ydbkzjnicqobylbs&st=69qmusrw&dl=0" volume="70%"></audio>
+        </figure>
+
+    </div>
+</section>
+
+</body>
+</html>
